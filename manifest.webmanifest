@@ -1,0 +1,33 @@
+{
+  "name": "Код ресурсу — Навігатор відновлення",
+  "short_name": "Код ресурсу",
+  "description": "Дбайливий навігатор внутрішніх сил: 10 запитань, карта 4 сфер, короткі тілесні та EFT-практики й гнучкий план на 7 днів.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F7FB",
+  "theme_color": "#6E6394",
+  "lang": "uk",
+  "categories": ["health", "lifestyle", "wellness"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-192.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
